@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Modified by Winmoon in 2026; see NOTICE.md for a summary of the changes. -->
+<!--
+    The upstream debug manifest hard-coded the original app's debug id
+    (org.fcitx.fcitx5.android.debug), which made debug plugins also answer the
+    original Fcitx5 app. The plugin action/queries now come from the main manifest
+    via ${mainApplicationId}, so only the directBootAware flag is kept here.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application>
+        <activity
+            android:name=".AboutActivity"
+            android:directBootAware="true"
+            android:exported="true"
+            android:theme="@style/DeviceSettingsTheme"
+            tools:targetApi="24" />
+    </application>
+</manifest>

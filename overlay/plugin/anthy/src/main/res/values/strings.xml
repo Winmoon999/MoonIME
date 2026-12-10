@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Modified by Winmoon in 2026 (app name changed to "MoonIME"); see NOTICE.md. -->
+<resources>
+    <string name="app_name_debug">MoonIME (Anthy Plugin | Debug)</string>
+    <string name="app_name_release">MoonIME (Anthy Plugin)</string>
+    <string name="description">Anthy (Japanese input method) engine support for Fcitx5</string>
+</resources>

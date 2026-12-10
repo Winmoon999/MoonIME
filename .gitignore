@@ -1,0 +1,18 @@
+# build outputs / local files
+*.apk
+*.aab
+apk/
+build/
+.gradle/
+.cxx/
+.kotlin/
+local.properties
+.idea/
+*.iml
+# signing keys: NEVER upload
+*.jks
+*.keystore
+keystore.properties
+# OS
+Thumbs.db
+.DS_Store

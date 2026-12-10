@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Modified by Winmoon in 2026 (app name changed to "MoonIME"); see NOTICE.md. -->
+<resources>
+    <string name="app_name_debug">MoonIME (complemento Anthy | Depuración)</string>
+    <string name="app_name_release">MoonIME (complemento Anthy)</string>
+    </resources>

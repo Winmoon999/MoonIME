@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Modified by Winmoon in 2026 (app name changed to "MoonIME"); see NOTICE.md. -->
+<resources>
+    <string name="app_name_debug">MoonIME（新酷音外掛程式 | 除錯模式）</string>
+    <string name="app_name_release">MoonIME（新酷音外掛程式）</string>
+    <string name="description">新酷音（注音輸入法）引擎支援</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Modified by Winmoon in 2026 (app name changed to "MoonIME"); see NOTICE.md. -->
+<resources>
+    <string name="app_name_debug">MoonIME (плагин Anthy | Отладка)</string>
+    <string name="app_name_release">MoonIME (плагин Anthy)</string>
+    <string name="description">Поддержка движка Anthy (японский метод ввода) для Fcitx5</string>
+</resources>
