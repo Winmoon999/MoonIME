@@ -848,11 +848,13 @@ ChewingEngine::toneChars(const std::string &syllable) {
         return it->second;
     }
     std::vector<std::string> out;
-    // most frequent characters first (built-in table)
+    // every character of the syllable, most frequent first (built-in table,
+    // not capped)
     for (auto &ch : splitChars(zhuyin_single::lookup(syllable.c_str()))) {
-        if (out.size() < 12) {
-            out.push_back(std::move(ch));
-        }
+        out.push_back(std::move(ch));
+    }
+    if (!out.empty()) {
+        return toneCache_.emplace(syllable, std::move(out)).first->second;
     }
     if (ChewingContext *a = auxContext()) {
         chewing_Reset(a);
@@ -947,6 +949,10 @@ ChewingEngine::toneCandidates(const std::string &syllable) {
     // all tones merged, most frequent first (built-in table)
     for (auto &ch : splitChars(zhuyin_single::lookup((syllable + "*").c_str()))) {
         out.emplace_back(std::move(ch), syllable);
+    }
+    if (!out.empty()) {
+        // the table holds every character of every tone: nothing to add
+        return out;
     }
     std::vector<std::string> syls;
     std::vector<const std::vector<std::string> *> lists;
